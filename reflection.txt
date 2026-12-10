@@ -1,0 +1,11 @@
+1. What I learned. Python can turn a plain CSV file into answers. Pandas does the calculations, and Streamlit turns them into an interactive page with only a few lines per element. Writing the logic as small functions, such as compute_kpis and summarize_by_category, kept the code organized and easy to test.
+
+2. How Pandas helps. Pandas works on whole columns at once instead of looping through rows. One line, quantity times unit price, calculated revenue for every order, and groupby summarized the data by category, store, or week. The same code would work on a file with millions of rows.
+
+3. Why these metrics and charts. I chose six KPIs (revenue, profit, profit margin, orders, units sold, and average order value) because a store manager would check them first. A line chart shows change over time, a bar chart compares categories (colored by margin, so it shows two measures at once), and a donut chart shows each store's share of the whole. The table keeps the raw data one glance away.
+
+4. Insights. Textbooks produced the most revenue (35 percent) but had the lowest margin, 31.5 percent, while apparel earned the highest margin at 57.5 percent. Revenue peaked in the week of September 14 during the textbook rush, and the Main Campus store produced 47 percent of sales. Because my dataset is fictional, these results show how the method works rather than real shopping behavior.
+
+5. Business decisions. A store could use a dashboard like this to stock up before busy weeks, promote high-margin categories, compare locations, and answer questions about a specific period or store immediately, without waiting for an analyst to build a report.
+
+6. Challenges. I had to make the three filters work together, show a clear message when no orders match, and keep the date picker from breaking while only one date was selected.
