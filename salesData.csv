@@ -1,0 +1,161 @@
+order_id,order_date,store,category,product,quantity,unit_price,unit_cost,customer_type
+ORD-1001,2026-09-01,Online,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1002,2026-09-01,Main Campus,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1003,2026-09-02,Student Union Kiosk,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1004,2026-09-04,Student Union Kiosk,Textbooks,Intro to Python Textbook,2,89.99,62.0,Student
+ORD-1005,2026-09-04,Main Campus,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1006,2026-09-04,Student Union Kiosk,Snacks,Trail Mix,2,4.99,2.2,Student
+ORD-1007,2026-09-04,Main Campus,Textbooks,Biology Lab Manual,1,54.0,36.0,Student
+ORD-1008,2026-09-05,Main Campus,Textbooks,Calculus Workbook,2,74.5,52.0,Student
+ORD-1009,2026-09-07,Main Campus,Electronics,Wireless Earbuds,1,59.99,38.0,Student
+ORD-1010,2026-09-07,Main Campus,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1011,2026-09-08,Online,Textbooks,Biology Lab Manual,2,54.0,36.0,Student
+ORD-1012,2026-09-09,Main Campus,Supplies,Backpack,1,44.99,22.0,Student
+ORD-1013,2026-09-10,Main Campus,Snacks,Energy Drink,1,3.49,1.6,Student
+ORD-1014,2026-09-10,Online,Apparel,Spirit T-Shirt,3,24.99,9.0,Faculty/Staff
+ORD-1015,2026-09-13,Student Union Kiosk,Textbooks,Intro to Python Textbook,2,89.99,62.0,Alumni/Guest
+ORD-1016,2026-09-13,Student Union Kiosk,Snacks,Trail Mix,4,4.99,2.2,Faculty/Staff
+ORD-1017,2026-09-13,Student Union Kiosk,Textbooks,Biology Lab Manual,2,54.0,36.0,Student
+ORD-1018,2026-09-14,Main Campus,Supplies,Notebook 3-Pack,2,11.99,5.0,Student
+ORD-1019,2026-09-14,Online,Electronics,Laptop Sleeve,1,27.99,12.0,Alumni/Guest
+ORD-1020,2026-09-14,Student Union Kiosk,Snacks,Granola Bars,3,5.49,2.5,Student
+ORD-1021,2026-09-15,Main Campus,Textbooks,Calculus Workbook,1,74.5,52.0,Student
+ORD-1022,2026-09-16,Student Union Kiosk,Snacks,Trail Mix,3,4.99,2.2,Student
+ORD-1023,2026-09-16,Online,Apparel,Bison Hoodie,1,49.99,24.0,Student
+ORD-1024,2026-09-16,Online,Textbooks,Biology Lab Manual,1,54.0,36.0,Faculty/Staff
+ORD-1025,2026-09-17,Online,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1026,2026-09-17,Student Union Kiosk,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1027,2026-09-17,Main Campus,Textbooks,Calculus Workbook,2,74.5,52.0,Alumni/Guest
+ORD-1028,2026-09-18,Main Campus,Textbooks,Calculus Workbook,1,74.5,52.0,Student
+ORD-1029,2026-09-18,Online,Textbooks,Biology Lab Manual,2,54.0,36.0,Student
+ORD-1030,2026-09-18,Online,Textbooks,Calculus Workbook,2,74.5,52.0,Student
+ORD-1031,2026-09-19,Main Campus,Textbooks,Biology Lab Manual,1,54.0,36.0,Faculty/Staff
+ORD-1032,2026-09-20,Online,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1033,2026-09-20,Main Campus,Textbooks,Biology Lab Manual,1,54.0,36.0,Student
+ORD-1034,2026-09-21,Main Campus,Textbooks,Biology Lab Manual,2,54.0,36.0,Student
+ORD-1035,2026-09-21,Online,Textbooks,Biology Lab Manual,1,54.0,36.0,Student
+ORD-1036,2026-09-21,Online,Textbooks,Calculus Workbook,1,74.5,52.0,Student
+ORD-1037,2026-09-22,Online,Apparel,Campus Cap,1,19.99,7.0,Faculty/Staff
+ORD-1038,2026-09-22,Main Campus,Apparel,Campus Cap,2,19.99,7.0,Student
+ORD-1039,2026-09-22,Main Campus,Supplies,Scientific Calculator,4,29.99,19.0,Student
+ORD-1040,2026-09-22,Online,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1041,2026-09-23,Student Union Kiosk,Snacks,Granola Bars,4,5.49,2.5,Alumni/Guest
+ORD-1042,2026-09-24,Main Campus,Supplies,Backpack,2,44.99,22.0,Student
+ORD-1043,2026-09-24,Main Campus,Supplies,Backpack,2,44.99,22.0,Student
+ORD-1044,2026-09-25,Online,Apparel,Bison Hoodie,2,49.99,24.0,Faculty/Staff
+ORD-1045,2026-09-25,Online,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1046,2026-09-25,Main Campus,Snacks,Granola Bars,1,5.49,2.5,Student
+ORD-1047,2026-09-26,Main Campus,Snacks,Trail Mix,2,4.99,2.2,Faculty/Staff
+ORD-1048,2026-09-27,Main Campus,Supplies,Backpack,4,44.99,22.0,Student
+ORD-1049,2026-09-28,Online,Supplies,Notebook 3-Pack,4,11.99,5.0,Student
+ORD-1050,2026-09-28,Student Union Kiosk,Snacks,Trail Mix,1,4.99,2.2,Alumni/Guest
+ORD-1051,2026-09-28,Online,Supplies,Scientific Calculator,3,29.99,19.0,Student
+ORD-1052,2026-09-29,Main Campus,Textbooks,Calculus Workbook,1,74.5,52.0,Student
+ORD-1053,2026-09-30,Online,Supplies,Notebook 3-Pack,2,11.99,5.0,Alumni/Guest
+ORD-1054,2026-10-01,Student Union Kiosk,Snacks,Trail Mix,5,4.99,2.2,Faculty/Staff
+ORD-1055,2026-10-01,Student Union Kiosk,Supplies,Backpack,4,44.99,22.0,Student
+ORD-1056,2026-10-02,Main Campus,Snacks,Granola Bars,4,5.49,2.5,Student
+ORD-1057,2026-10-02,Main Campus,Textbooks,Calculus Workbook,2,74.5,52.0,Student
+ORD-1058,2026-10-03,Student Union Kiosk,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1059,2026-10-03,Main Campus,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1060,2026-10-04,Student Union Kiosk,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1061,2026-10-04,Student Union Kiosk,Snacks,Granola Bars,2,5.49,2.5,Alumni/Guest
+ORD-1062,2026-10-06,Main Campus,Supplies,Backpack,4,44.99,22.0,Faculty/Staff
+ORD-1063,2026-10-06,Student Union Kiosk,Snacks,Trail Mix,1,4.99,2.2,Student
+ORD-1064,2026-10-07,Main Campus,Supplies,Backpack,1,44.99,22.0,Student
+ORD-1065,2026-10-07,Online,Apparel,Spirit T-Shirt,1,24.99,9.0,Student
+ORD-1066,2026-10-07,Student Union Kiosk,Snacks,Energy Drink,2,3.49,1.6,Faculty/Staff
+ORD-1067,2026-10-08,Main Campus,Textbooks,Biology Lab Manual,2,54.0,36.0,Student
+ORD-1068,2026-10-08,Online,Electronics,Laptop Sleeve,1,27.99,12.0,Faculty/Staff
+ORD-1069,2026-10-08,Main Campus,Supplies,Notebook 3-Pack,3,11.99,5.0,Student
+ORD-1070,2026-10-08,Main Campus,Snacks,Energy Drink,4,3.49,1.6,Faculty/Staff
+ORD-1071,2026-10-10,Student Union Kiosk,Snacks,Energy Drink,2,3.49,1.6,Faculty/Staff
+ORD-1072,2026-10-11,Main Campus,Supplies,Backpack,4,44.99,22.0,Student
+ORD-1073,2026-10-12,Main Campus,Apparel,Campus Cap,2,19.99,7.0,Student
+ORD-1074,2026-10-12,Main Campus,Electronics,Laptop Sleeve,1,27.99,12.0,Student
+ORD-1075,2026-10-13,Online,Apparel,Bison Hoodie,1,49.99,24.0,Student
+ORD-1076,2026-10-13,Main Campus,Apparel,Bison Hoodie,3,49.99,24.0,Student
+ORD-1077,2026-10-14,Student Union Kiosk,Supplies,Notebook 3-Pack,3,11.99,5.0,Student
+ORD-1078,2026-10-14,Main Campus,Apparel,Spirit T-Shirt,2,24.99,9.0,Student
+ORD-1079,2026-10-14,Online,Electronics,USB-C Charger,2,19.99,9.0,Alumni/Guest
+ORD-1080,2026-10-15,Main Campus,Apparel,Campus Cap,1,19.99,7.0,Student
+ORD-1081,2026-10-15,Main Campus,Supplies,Notebook 3-Pack,2,11.99,5.0,Faculty/Staff
+ORD-1082,2026-10-15,Main Campus,Apparel,Spirit T-Shirt,3,24.99,9.0,Faculty/Staff
+ORD-1083,2026-10-16,Student Union Kiosk,Snacks,Energy Drink,6,3.49,1.6,Student
+ORD-1084,2026-10-16,Main Campus,Apparel,Campus Cap,3,19.99,7.0,Student
+ORD-1085,2026-10-18,Online,Electronics,USB-C Charger,1,19.99,9.0,Student
+ORD-1086,2026-10-19,Student Union Kiosk,Snacks,Trail Mix,4,4.99,2.2,Student
+ORD-1087,2026-10-20,Online,Supplies,Scientific Calculator,2,29.99,19.0,Student
+ORD-1088,2026-10-21,Main Campus,Supplies,Scientific Calculator,1,29.99,19.0,Student
+ORD-1089,2026-10-21,Student Union Kiosk,Snacks,Trail Mix,3,4.99,2.2,Student
+ORD-1090,2026-10-21,Student Union Kiosk,Electronics,Wireless Earbuds,2,59.99,38.0,Student
+ORD-1091,2026-10-21,Student Union Kiosk,Snacks,Trail Mix,3,4.99,2.2,Student
+ORD-1092,2026-10-22,Student Union Kiosk,Apparel,Spirit T-Shirt,1,24.99,9.0,Student
+ORD-1093,2026-10-23,Main Campus,Electronics,Laptop Sleeve,1,27.99,12.0,Student
+ORD-1094,2026-10-26,Online,Apparel,Spirit T-Shirt,1,24.99,9.0,Alumni/Guest
+ORD-1095,2026-10-27,Online,Apparel,Bison Hoodie,2,49.99,24.0,Student
+ORD-1096,2026-10-28,Main Campus,Supplies,Scientific Calculator,1,29.99,19.0,Alumni/Guest
+ORD-1097,2026-10-28,Online,Apparel,Bison Hoodie,3,49.99,24.0,Student
+ORD-1098,2026-10-28,Main Campus,Apparel,Bison Hoodie,1,49.99,24.0,Student
+ORD-1099,2026-10-29,Student Union Kiosk,Snacks,Trail Mix,2,4.99,2.2,Student
+ORD-1100,2026-10-29,Student Union Kiosk,Snacks,Granola Bars,4,5.49,2.5,Student
+ORD-1101,2026-10-30,Online,Supplies,Notebook 3-Pack,1,11.99,5.0,Student
+ORD-1102,2026-10-30,Main Campus,Supplies,Backpack,3,44.99,22.0,Student
+ORD-1103,2026-10-30,Main Campus,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1104,2026-10-30,Main Campus,Textbooks,Intro to Python Textbook,1,89.99,62.0,Student
+ORD-1105,2026-10-31,Main Campus,Supplies,Notebook 3-Pack,4,11.99,5.0,Student
+ORD-1106,2026-10-31,Online,Apparel,Campus Cap,3,19.99,7.0,Faculty/Staff
+ORD-1107,2026-10-31,Main Campus,Snacks,Granola Bars,3,5.49,2.5,Student
+ORD-1108,2026-11-02,Online,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1109,2026-11-03,Main Campus,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1110,2026-11-03,Online,Electronics,Wireless Earbuds,1,59.99,38.0,Student
+ORD-1111,2026-11-03,Online,Electronics,USB-C Charger,1,19.99,9.0,Faculty/Staff
+ORD-1112,2026-11-03,Main Campus,Apparel,Spirit T-Shirt,2,24.99,9.0,Student
+ORD-1113,2026-11-04,Main Campus,Supplies,Notebook 3-Pack,1,11.99,5.0,Faculty/Staff
+ORD-1114,2026-11-04,Student Union Kiosk,Snacks,Trail Mix,1,4.99,2.2,Student
+ORD-1115,2026-11-04,Student Union Kiosk,Snacks,Trail Mix,2,4.99,2.2,Student
+ORD-1116,2026-11-04,Main Campus,Apparel,Bison Hoodie,1,49.99,24.0,Faculty/Staff
+ORD-1117,2026-11-06,Main Campus,Apparel,Spirit T-Shirt,3,24.99,9.0,Student
+ORD-1118,2026-11-06,Online,Apparel,Spirit T-Shirt,3,24.99,9.0,Student
+ORD-1119,2026-11-06,Student Union Kiosk,Snacks,Granola Bars,4,5.49,2.5,Student
+ORD-1120,2026-11-06,Main Campus,Snacks,Energy Drink,1,3.49,1.6,Student
+ORD-1121,2026-11-06,Main Campus,Snacks,Granola Bars,2,5.49,2.5,Student
+ORD-1122,2026-11-07,Main Campus,Snacks,Granola Bars,3,5.49,2.5,Student
+ORD-1123,2026-11-07,Main Campus,Snacks,Granola Bars,1,5.49,2.5,Student
+ORD-1124,2026-11-09,Student Union Kiosk,Supplies,Scientific Calculator,4,29.99,19.0,Faculty/Staff
+ORD-1125,2026-11-09,Main Campus,Apparel,Spirit T-Shirt,1,24.99,9.0,Student
+ORD-1126,2026-11-10,Student Union Kiosk,Supplies,Notebook 3-Pack,3,11.99,5.0,Student
+ORD-1127,2026-11-10,Main Campus,Supplies,Notebook 3-Pack,1,11.99,5.0,Student
+ORD-1128,2026-11-10,Student Union Kiosk,Snacks,Trail Mix,1,4.99,2.2,Student
+ORD-1129,2026-11-10,Main Campus,Apparel,Bison Hoodie,2,49.99,24.0,Faculty/Staff
+ORD-1130,2026-11-10,Main Campus,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1131,2026-11-10,Student Union Kiosk,Supplies,Backpack,2,44.99,22.0,Alumni/Guest
+ORD-1132,2026-11-12,Main Campus,Supplies,Notebook 3-Pack,3,11.99,5.0,Student
+ORD-1133,2026-11-12,Online,Supplies,Backpack,1,44.99,22.0,Student
+ORD-1134,2026-11-12,Main Campus,Snacks,Granola Bars,4,5.49,2.5,Student
+ORD-1135,2026-11-12,Online,Apparel,Bison Hoodie,1,49.99,24.0,Faculty/Staff
+ORD-1136,2026-11-12,Online,Supplies,Scientific Calculator,2,29.99,19.0,Student
+ORD-1137,2026-11-14,Main Campus,Snacks,Energy Drink,4,3.49,1.6,Student
+ORD-1138,2026-11-15,Main Campus,Snacks,Trail Mix,4,4.99,2.2,Student
+ORD-1139,2026-11-16,Online,Textbooks,Biology Lab Manual,1,54.0,36.0,Faculty/Staff
+ORD-1140,2026-11-17,Student Union Kiosk,Snacks,Trail Mix,3,4.99,2.2,Student
+ORD-1141,2026-11-17,Online,Apparel,Bison Hoodie,1,49.99,24.0,Student
+ORD-1142,2026-11-17,Main Campus,Supplies,Notebook 3-Pack,3,11.99,5.0,Student
+ORD-1143,2026-11-17,Online,Textbooks,Intro to Python Textbook,2,89.99,62.0,Student
+ORD-1144,2026-11-17,Main Campus,Electronics,Laptop Sleeve,2,27.99,12.0,Faculty/Staff
+ORD-1145,2026-11-18,Online,Electronics,Wireless Earbuds,1,59.99,38.0,Student
+ORD-1146,2026-11-19,Online,Apparel,Bison Hoodie,1,49.99,24.0,Alumni/Guest
+ORD-1147,2026-11-20,Student Union Kiosk,Snacks,Trail Mix,2,4.99,2.2,Faculty/Staff
+ORD-1148,2026-11-21,Student Union Kiosk,Snacks,Trail Mix,5,4.99,2.2,Student
+ORD-1149,2026-11-22,Main Campus,Electronics,Laptop Sleeve,2,27.99,12.0,Faculty/Staff
+ORD-1150,2026-11-23,Online,Electronics,USB-C Charger,2,19.99,9.0,Faculty/Staff
+ORD-1151,2026-11-24,Online,Textbooks,Intro to Python Textbook,2,89.99,62.0,Student
+ORD-1152,2026-11-24,Main Campus,Apparel,Campus Cap,1,19.99,7.0,Student
+ORD-1153,2026-11-24,Online,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1154,2026-11-24,Online,Electronics,Wireless Earbuds,2,59.99,38.0,Student
+ORD-1155,2026-11-24,Main Campus,Snacks,Energy Drink,3,3.49,1.6,Student
+ORD-1156,2026-11-25,Main Campus,Supplies,Notebook 3-Pack,4,11.99,5.0,Student
+ORD-1157,2026-11-28,Online,Electronics,USB-C Charger,1,19.99,9.0,Student
+ORD-1158,2026-11-29,Student Union Kiosk,Electronics,USB-C Charger,1,19.99,9.0,Faculty/Staff
+ORD-1159,2026-11-30,Online,Electronics,Laptop Sleeve,2,27.99,12.0,Student
+ORD-1160,2026-11-30,Online,Electronics,Laptop Sleeve,2,27.99,12.0,Faculty/Staff
